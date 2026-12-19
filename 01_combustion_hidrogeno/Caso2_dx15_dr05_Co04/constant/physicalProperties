@@ -1,0 +1,21 @@
+FoamFile
+{
+    version  2.0;
+    format   ascii;
+    class    dictionary;
+    object   physicalProperties;
+}
+
+thermoType
+{
+    type            hePsiThermo;
+    mixture         coefficientWilkeMultiComponentMixture;
+    transport       sutherland;
+    thermo          janaf;
+    equationOfState perfectGas;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+defaultSpecie N2;
+#include "thermo.GRI"

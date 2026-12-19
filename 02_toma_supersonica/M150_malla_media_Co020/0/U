@@ -1,0 +1,40 @@
+FoamFile
+{
+    version  2.0;
+    format   ascii;
+    class    volVectorField;
+    object   U;
+}
+
+dimensions      [0 1 -1 0 0 0 0];
+internalField   uniform (510.438514448 0 0);
+
+boundaryField
+{
+    entrada
+    {
+        type    fixedValue;
+        value   uniform (510.438514448 0 0);
+    }
+    salidaMotor
+    {
+        type    pressureInletOutletVelocity;
+        value   uniform (510.438514448 0 0);
+    }
+    salidaExterior
+    {
+        type    zeroGradient;
+    }
+    "(cono|carena|paredTunel)"
+    {
+        type    slip;
+    }
+    "(azimutMenos|azimutMas)"
+    {
+        type    wedge;
+    }
+    eje
+    {
+        type    empty;
+    }
+}

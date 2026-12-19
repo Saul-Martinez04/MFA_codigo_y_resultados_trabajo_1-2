@@ -1,0 +1,3 @@
+Running blockMesh on /home/alumno/OpenFOAM/alumno-10/run/tomaLTS.8IG8WC/M150_malla_media_Co020
+Running checkMesh on /home/alumno/OpenFOAM/alumno-10/run/tomaLTS.8IG8WC/M150_malla_media_Co020
+Running rhoCentralFoam on /home/alumno/OpenFOAM/alumno-10/run/tomaLTS.8IG8WC/M150_malla_media_Co020

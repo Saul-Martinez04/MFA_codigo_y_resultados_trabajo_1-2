@@ -1,0 +1,80 @@
+FoamFile
+{
+    version  2.0;
+    format   ascii;
+    class    dictionary;
+    object   controlDict;
+}
+
+application         rhoCentralFoam;
+startFrom           startTime;
+startTime           0;
+stopAt              endTime;
+endTime 10000;
+deltaT              1;
+writeControl        timeStep;
+writeInterval       100;
+purgeWrite          2;
+writeFormat         ascii;
+writePrecision      12;
+writeCompression    off;
+timeFormat          general;
+timePrecision       12;
+runTimeModifiable   true;
+adjustTimeStep      yes;
+maxCo               0.2;
+maxDeltaT           1e-5;
+rDeltaTSmoothingCoeff 0.2;
+
+functions
+{
+    Ma
+    {
+        type            MachNo;
+        libs            ("libfieldFunctionObjects.so");
+        executeControl  writeTime;
+        writeControl    writeTime;
+    }
+    caudalEntrada
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   10;
+        log             false;
+        writeFields     false;
+        regionType      patch;
+        name            entrada;
+        operation       sum;
+        fields          (phi);
+    }
+
+    caudalMotor
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   10;
+        log             false;
+        writeFields     false;
+        regionType      patch;
+        name            salidaMotor;
+        operation       sum;
+        fields          (phi);
+    }
+
+    caudalExterior
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   10;
+        log             false;
+        writeFields     false;
+        regionType      patch;
+        name            salidaExterior;
+        operation       sum;
+        fields          (phi);
+    }
+
+}

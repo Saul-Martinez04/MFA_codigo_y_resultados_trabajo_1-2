@@ -1,0 +1,11 @@
+reactions
+{
+    hydrogenGlobal
+    {
+        type      irreversibleArrhenius;
+        reaction  "2H2 + O2 = 2H2O";
+        A         1.4e13;
+        beta      0;
+        Ta        12995;
+    }
+}

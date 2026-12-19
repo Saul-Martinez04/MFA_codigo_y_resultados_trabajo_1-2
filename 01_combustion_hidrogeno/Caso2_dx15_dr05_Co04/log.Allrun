@@ -1,0 +1,3 @@
+Running blockMesh on /home/alumno/OpenFOAM/alumno-10/run/quemador.OIS74J/Caso2_dx15_dr05_Co04
+Running checkMesh on /home/alumno/OpenFOAM/alumno-10/run/quemador.OIS74J/Caso2_dx15_dr05_Co04
+Running reactingFoam on /home/alumno/OpenFOAM/alumno-10/run/quemador.OIS74J/Caso2_dx15_dr05_Co04

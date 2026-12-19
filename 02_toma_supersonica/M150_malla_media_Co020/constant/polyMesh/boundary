@@ -1,0 +1,81 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  10
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+9
+(
+    entrada
+    {
+        type            patch;
+        nFaces          83;
+        startFace       17928;
+    }
+    salidaMotor
+    {
+        type            patch;
+        nFaces          26;
+        startFace       18011;
+    }
+    salidaExterior
+    {
+        type            patch;
+        nFaces          54;
+        startFace       18037;
+    }
+    cono
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          79;
+        startFace       18091;
+    }
+    carena
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          137;
+        startFace       18170;
+    }
+    paredTunel
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          112;
+        startFace       18307;
+    }
+    azimutMenos
+    {
+        type            wedge;
+        inGroups        List<word> 1(wedge);
+        nFaces          9095;
+        startFace       18419;
+    }
+    azimutMas
+    {
+        type            wedge;
+        inGroups        List<word> 1(wedge);
+        nFaces          9095;
+        startFace       27514;
+    }
+    eje
+    {
+        type            empty;
+        inGroups        List<word> 1(empty);
+        nFaces          0;
+        startFace       36609;
+    }
+)
+
+// ************************************************************************* //

@@ -1,0 +1,42 @@
+FoamFile
+{
+    version  2.0;
+    format   ascii;
+    class    volScalarField;
+    object   p;
+}
+
+dimensions      [1 -1 -2 0 0 0 0];
+internalField   uniform 101325;
+
+boundaryField
+{
+    entrada
+    {
+        type    fixedValue;
+        value   uniform 101325;
+    }
+    salidaMotor
+    {
+        type    fixedValue;
+        value   uniform 285000;
+    }
+    salidaExterior
+    {
+        type    waveTransmissive;
+        gamma   1.40000013189;
+        value   uniform 101325;
+    }
+    "(cono|carena|paredTunel)"
+    {
+        type    zeroGradient;
+    }
+    "(azimutMenos|azimutMas)"
+    {
+        type    wedge;
+    }
+    eje
+    {
+        type    empty;
+    }
+}

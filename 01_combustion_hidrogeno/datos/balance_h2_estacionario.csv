@@ -1,0 +1,2 @@
+caso,t_s,sector_grados,calor_especifico_J_kg,h2_fuel_conv_kg_s,h2_fuel_dif_kg_s,h2_air_conv_kg_s,h2_air_dif_kg_s,h2_outlet_conv_kg_s,h2_outlet_dif_kg_s,h2_consumo_balance_kg_s,potencia_balance_H2_W,potencia_Qdot_W,diferencia_pct
+Caso5_dx15_dr05_Co02,2.2,5.000000000019516,119956259.43570663,-2.630817746923851e-06,-1.9762909188284128e-07,0.0,1.8946994507132554e-08,5.933538089238722e-09,-0.0,2.803566306210321e-06,336.305327172971,336.30575579525674,-0.00012745017841091558

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
+**/processor[0-9]*/
+**/casos/
+**/casos_nuevos/
+**/casos_p270/
+**/repeticion/
+**/figuras_ref/
+**/comparaciones/
+**/comprobaciones/
+**/control_courant/
+**/nuevas_series/
+*.zip

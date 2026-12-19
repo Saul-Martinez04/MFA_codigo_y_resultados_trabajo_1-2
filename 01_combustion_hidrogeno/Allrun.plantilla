@@ -1,0 +1,21 @@
+#!/bin/sh
+set -e
+
+cd -- "$(dirname -- "$0")"
+: "${WM_PROJECT_DIR:?Activa el entorno de OpenFOAM 10 antes de ejecutar Allrun.}"
+. "$WM_PROJECT_DIR/bin/tools/RunFunctions"
+
+application="$(getApplication)"
+if [ -z "$application" ] || ! command -v "$application" >/dev/null 2>&1; then
+    printf 'Solver de system/controlDict no disponible: %s\n' "$application" >&2
+    exit 1
+fi
+
+runApplication -o blockMesh
+runApplication -o checkMesh
+if ! grep -Fxq 'Mesh OK.' log.checkMesh; then
+    printf 'La malla no superó checkMesh. Revisa log.checkMesh.\n' >&2
+    exit 1
+fi
+
+runApplication -o "$application"

@@ -1,0 +1,115 @@
+FoamFile
+{
+    version  2.0;
+    format   ascii;
+    class    dictionary;
+    object   controlDict;
+}
+
+application         reactingFoam;
+startFrom           startTime;
+startTime           0;
+stopAt              endTime;
+endTime             5;
+deltaT              1e-6;
+writeControl        adjustableRunTime;
+writeInterval       0.1;
+purgeWrite          3;
+writeFormat         ascii;
+writePrecision      12;
+writeCompression    off;
+timeFormat          general;
+timePrecision       12;
+runTimeModifiable   true;
+adjustTimeStep      yes;
+maxCo               0.4;
+maxDeltaT           0.02;
+
+functions
+{
+    probes
+    {
+        type                probes;
+        libs                ("libsampling.so");
+        writeControl        timeStep;
+        writeInterval       5;
+        probeLocations      ((0.05 0.004875 0));
+        fixedLocations      true;
+        interpolationScheme cellPoint;
+        fields              (p U T H2 O2 H2O N2);
+    }
+
+    residuals
+    {
+        type            residuals;
+        libs            ("libutilityFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   1;
+        fields          (p U h H2 O2 H2O);
+    }
+
+    Qdot
+    {
+        type            Qdot;
+        libs            ("libcombustionModels.so");
+        executeControl  timeStep;
+        executeInterval 5;
+        writeControl    writeTime;
+    }
+
+    calorTotal
+    {
+        type            volFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   5;
+        log             false;
+        writeFields     false;
+        regionType      all;
+        operation       volIntegrate;
+        fields          (Qdot);
+    }
+
+    caudalFuel
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   5;
+        log             false;
+        writeFields     false;
+        regionType      patch;
+        name            fuel;
+        operation       sum;
+        fields          (phi);
+    }
+
+    caudalAir
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   5;
+        log             false;
+        writeFields     false;
+        regionType      patch;
+        name            air;
+        operation       sum;
+        fields          (phi);
+    }
+
+    caudalOutlet
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   5;
+        log             false;
+        writeFields     false;
+        regionType      patch;
+        name            outlet;
+        operation       sum;
+        fields          (phi);
+    }
+
+}

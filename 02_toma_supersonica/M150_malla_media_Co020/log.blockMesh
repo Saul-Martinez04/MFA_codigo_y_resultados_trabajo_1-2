@@ -1,0 +1,136 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  10
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 10-e450dce21ea5
+Exec   : blockMesh
+Date   : Dec 03 2026
+Time   : 23:47:41
+Host   : "ubuntu18"
+PID    : 12804
+I/O    : uncollated
+Case   : /home/alumno/OpenFOAM/alumno-10/run/tomaLTS.8IG8WC/M150_malla_media_Co020
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+No non-linear block edges defined
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 15
+		Number of boundary faces : 54
+		Number of defined boundary faces : 54
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 0.001
+    Block 0 cell size :
+        i : 0.00257575757576 .. 0.00257575757576
+        j : 0.00173076923077
+        k : 0 0 0.000150990187034 0.000150990187034 
+    Block 1 cell size :
+        i : 0.00257575757576 .. 0.00257575757576
+        j : 0.00133333333332 .. 0.00133333333332
+        k : 0.00392574486288 0.00392574486288 0.00404206322919 0.00404206322919 
+    Block 2 cell size :
+        i : 0.00257575757576 .. 0.00257575757576
+        j : 0.00242592592593 .. 0.00242592592593
+        k : 0.0042746999618 0.0042746999618 0.00448633476717 0.00448633476717 
+    Block 3 cell size :
+        i : 0.00257694101601 .. 0.00257694101601 0.0025712165935 .. 0.0025712165935 0.00257694101601 .. 0.00257694101601 0.0025712165935 .. 0.0025712165935 
+        j : 0.00173076923077 0.00170673076923 .. 0.00170673076923 0.00173076923077 0.00170673076923 .. 0.00170673076923 
+        k : 0 5.45242342067e-05 0.000150990187034 0.000203417335309 
+    Block 4 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00133333333332 .. 0.00133333333332
+        k : 0.00392574486288 0.00392574486288 0.00404206322919 0.00404206322919 
+    Block 5 cell size :
+        i : 0.0025 .. 0.0025
+        j : 0.00242592592593 .. 0.00242592592593
+        k : 0.0042746999618 0.0042746999618 0.00448633476717 0.00448633476717 
+    Block 6 cell size :
+        i : 0.00254662406288 .. 0.00254662406288 0.00254059729803 .. 0.00254059729803 0.00254662406288 .. 0.00254662406288 0.00254059729803 .. 0.00254059729803 
+        j : 0.00144230769231 .. 0.00144230769231 0.00141696832579 .. 0.00141696832579 0.00144230769231 .. 0.00144230769231 0.00141696832579 .. 0.00141696832579 
+        k : 0.00065429081048 0.000708173583108 0.000780115966342 0.000831788163682 
+    Block 7 cell size :
+        i : 0.00247093134872 .. 0.00247093134872
+        j : 0.00242592592593 .. 0.00242592592593 0.00242668845316 .. 0.00242668845316 0.00242592592593 .. 0.00242592592593 0.00242668845316 .. 0.00242668845316 
+        k : 0.0042746999618 0.00427110777696 0.00448633476717 0.00448280910427 
+    Block 8 cell size :
+        i : 0.00225
+        j : 0.00101153846154 .. 0.00101153846154 0.00101009615385 .. 0.00101009615385 0.00101153846154 .. 0.00101153846154 0.00101009615385 
+        k : 0.00157029794515 0.00157029794515 0.00165854332113 0.00165841749597 
+    Block 9 cell size :
+        i : 0.0022503124783
+        j : 0.00243888888889 .. 0.00243888888889 0.00243958333334 .. 0.00243958333334 0.00243888888889 .. 0.00243888888889 0.00243958333334 .. 0.00243958333334 
+        k : 0.0042136328195 0.00421036136545 0.00442639849787 0.0044231876263 
+    Block 10 cell size :
+        i : 0.00266666666667 0.00266670395684 0.00266666666667 0.00266670395684 
+        j : 0.000999999999999 .. 0.000999999999999 0.0010141025641 .. 0.0010141025641 0.000999999999999 .. 0.000999999999999 0.0010141025641 .. 0.0010141025641 
+        k : 0.00157029794515 0.00157029794515 0.00165753671988 0.0016587670103 
+    Block 11 cell size :
+        i : 0.00269175696443 0.0026908404333 .. 0.0026908404333 0.00269175696443 0.0026908404333 .. 0.0026908404333 
+        j : 0.00244444444445 .. 0.00244444444445 0.00243765432099 .. 0.00243765432099 0.00244444444445 .. 0.00244444444445 0.00243765432099 .. 0.00243765432099 
+        k : 0.00418746118708 0.00421944873781 0.00440071152531 0.00443210671399 
+    Block 12 cell size :
+        i : 0.0025
+        j : 0.00142307692308
+        k : 0.00157029794515 0.00157029794515 0.00169444543227 0.00169444543227 
+    Block 13 cell size :
+        i : 0.0025
+        j : 0.00224074074075 .. 0.00224074074075
+        k : 0.0051470877091 0.0051470877091 0.00534256718581 0.00534256718581 
+
+There are no merge patch pairs edges
+
+Adding cell zones
+    0	conducto
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-0.115 0 -0.00785148972576) (0.17 0.179828679885 0.00785148972576)
+  nPoints: 18682
+  nCells: 9095
+  nFaces: 36609
+  nInternalFaces: 17928
+----------------
+Patches
+----------------
+  patch 0 (start: 17928 size: 83) name: entrada
+  patch 1 (start: 18011 size: 26) name: salidaMotor
+  patch 2 (start: 18037 size: 54) name: salidaExterior
+  patch 3 (start: 18091 size: 79) name: cono
+  patch 4 (start: 18170 size: 137) name: carena
+  patch 5 (start: 18307 size: 112) name: paredTunel
+  patch 6 (start: 18419 size: 9095) name: azimutMenos
+  patch 7 (start: 27514 size: 9095) name: azimutMas
+  patch 8 (start: 36609 size: 0) name: eje
+
+End
+

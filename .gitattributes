@@ -1,0 +1,6 @@
+# Conservar los campos, los registros y los CSV tal como se exportaron.
+* -text
+*.md text eol=lf
+*.sh text eol=lf
+Allrun text eol=lf
+Allrun.plantilla text eol=lf

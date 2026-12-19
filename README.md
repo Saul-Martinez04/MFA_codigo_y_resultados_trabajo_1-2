@@ -1,6 +1,6 @@
 # Mecánica de Fluidos Avanzadas
 
-Código y resultados de los trabajos 1 y 2 del Máster en Ingeniería Aeronáutica de la Universidade de Vigo. Las simulaciones se hicieron con OpenFOAM Foundation 10.
+Código y resultados de los trabajos 1 y 2 de la asignatura Mecánica de Fluidos Avanzadas (MFA) de la Universidade de Vigo. Las simulaciones se hicieron con OpenFOAM Foundation 10.
 
 | Trabajo | Caso de referencia | Datos |
 |---|---|---|

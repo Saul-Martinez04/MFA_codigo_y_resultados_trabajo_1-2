@@ -1,5 +1,7 @@
 # Trabajo 2. Toma de aire supersónica
 
+**Fecha de entrega** 24/12/2026
+
 En este trabajo estudié cómo cambian el caudal hacia el motor y la posición de las ondas al variar el Mach de vuelo. Mantuve fija la posición del cono y utilicé `rhoCentralFoam`.
 
 El **caso de referencia** tiene 9 095 celdas y un Courant objetivo de 0,20. A Mach 1,50 y con 285 kPa a la salida, el caudal medio del anillo completo fue de 3,426 kg/s.

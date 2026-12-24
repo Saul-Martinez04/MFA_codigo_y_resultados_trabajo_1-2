@@ -1,5 +1,7 @@
 # Trabajo 1. Combustión de hidrógeno en aire
 
+**Fecha de entrega** 24/12/2026
+
 El primer trabajo trata sobre la combustión laminar de hidrógeno en un quemador coaxial. Para simularla utilicé `reactingFoam` y una cuña de 5°. El hidrógeno entra por el centro y el aire por el anillo exterior.
 
 El caso de entrega es el **caso 2**, con una malla de 1,5 × 0,5 mm y un número de Courant objetivo de 0,4. Los mapas de régimen estacionario de la memoria corresponden al **caso 5**, porque al reducir el Courant objetivo a 0,2 con la misma malla, la potencia de la llama se estabilizó.
